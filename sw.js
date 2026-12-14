@@ -1,4 +1,4 @@
-const CACHE_NAME = 'clinoma-marketing-plan-20261214030606';
+const CACHE_NAME = 'clinoma-marketing-plan-20261214033147';
 const CORE_ASSETS = ['./', './index.html', './manifest.json'];
 
 self.addEventListener('install', (event) => {
